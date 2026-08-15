@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "vighnesh.omanews",
+  "name": "Omanews",
+  "version": "1.0.0",
+  "author": "SVIGHNESH",
+  "description": "Hacker News triage in the bar: unread-count badge, Top/New/Best dropdown, open stories or comments in the browser.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Omanews",
+    "description": "Hacker News reader with an unread badge and anchored dropdown",
+    "category": "News",
+    "allowMultiple": false
+  }
+}
